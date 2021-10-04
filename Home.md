@@ -9,4 +9,4 @@
 Размеры устройства: 22mm x 11.5mm x 22.5mm
 Вес: 9 грамм
 Температура использования: от -30 до +60 градусов по Цельсию
-![](http://robotday.ru/2015/03/28/%D1%81%D0%B5%D1%80%D0%B2%D0%BE%D0%BF%D1%80%D0%B8%D0%B2%D0%BE%D0%B4-tower-pro-9g-sg90/)
+![](http://robotday.ru/wp-content/uploads/2015/04/DSC_8012.jpg)
