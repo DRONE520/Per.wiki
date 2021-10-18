@@ -20,3 +20,5 @@
 Желтый провод – Сигнал управления ( подключается к цифровому пину)
 ![](https://docs.px4.io/master/assets/img/pixhawk4_power_management_board.c1d457c8.png)
 Схема подключения сервопривода.
+Для управления питанием нам нужно реле как например вот тут:  
+https://mcustore.ru/store/ispolnitelnye-moduli/relejnyj-modul-2-kanala-5v/?gclid=EAIaIQobChMIrJC7nPbT8wIVjxh7Ch36qA0ZEAQYASABEgKzcvD_BwE 
